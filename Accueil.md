@@ -19,7 +19,7 @@ En d'autres termes, les tâches entrées doivent être stockées et l'utilisateu
 
 ## Table des matières
 
-* [A. Analyse et conception](Analyse-et-conception.md)
+* [A. Analyse et conception](https://github.com/melvinmajor/TaskList/wiki/Analyse-et-conception)
   * [A.1 Description du sujet](https://github.com/melvinmajor/TaskList/wiki/Analyse-et-conception#description-du-sujet)
   * [A.2 Cahier des charges](https://github.com/melvinmajor/TaskList/wiki/Analyse-et-conception#cahier-des-charges)
   * [A.3 Diagramme de classe UML](https://github.com/melvinmajor/TaskList/wiki/Analyse-et-conception#diagramme-de-classe-UML)
@@ -27,15 +27,15 @@ En d'autres termes, les tâches entrées doivent être stockées et l'utilisateu
   * [A.5 Architecture MVC](https://github.com/melvinmajor/TaskList/wiki/Analyse-et-conception#architecture-mvc)
   * [A.6 Collection](https://github.com/melvinmajor/TaskList/wiki/Analyse-et-conception#collection)
   * [A.7 Interface graphique](https://github.com/melvinmajor/TaskList/wiki/Analyse-et-conception#interface-graphique)
-* [B. Implémentation et robustesse](Implémentation-et-robustesse.md)
+* [B. Implémentation et robustesse](https://github.com/melvinmajor/TaskList/wiki/Impl%C3%A9mentation-et-robustesse)
   * [B.1 Gestion des erreurs](https://github.com/melvinmajor/TaskList/wiki/Impl%C3%A9mentation-et-robustesse#gestion-des-erreurs)
   * [B.2 Tests unitaires](https://github.com/melvinmajor/TaskList/wiki/Impl%C3%A9mentation-et-robustesse#tests-unitaires)
   * [B.3 Git](https://github.com/melvinmajor/TaskList/wiki/Impl%C3%A9mentation-et-robustesse#git)
   * [B.4 Propreté du code](https://github.com/melvinmajor/TaskList/wiki/Impl%C3%A9mentation-et-robustesse#propret%C3%A9-du-code)
-* [C. Documentation](Documentation.md)
+* [C. Documentation](https://github.com/melvinmajor/TaskList/wiki/Documentation)
   * [C.1 Javadoc](https://github.com/melvinmajor/TaskList/wiki/Documentation#javadoc)
   * [C.2 Manuel d'installation](https://github.com/melvinmajor/TaskList/wiki/Documentation#manuel-dinstallation)
-* [D. Bilan](Bilan.md)
+* [D. Bilan](https://github.com/melvinmajor/TaskList/wiki/Bilan)
   * [D.1 Conclusion sur le résultat obtenu](https://github.com/melvinmajor/TaskList/wiki/Bilan#conclusion-sur-le-r%C3%A9sultat-obtenu)
   * [D.2 Conclusion sur l'apprentissage](https://github.com/melvinmajor/TaskList/wiki/Bilan#conclusion-sur-lapprentissage)
   * [D.3 Points forts et pistes d'amélioration](https://github.com/melvinmajor/TaskList/wiki/Bilan#points-forts-et-pistes-dam%C3%A9lioration)
