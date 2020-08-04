@@ -25,15 +25,15 @@ En d'autres termes, les tâches entrées doivent être stockées et l'utilisateu
 
 * En tant qu'utilisateur, je veux... :
   * Ajouter une tâche en indiquant une description quelconque,
-  * Voir toutes les tâches enregistré **afin de** parcourir toutes mes tâches en cours,
+  * Voir toutes les tâches enregistrées **afin de** parcourir toutes mes tâches en cours,
   * Supprimer une tâche de façon rapide **afin de** supprimer les tâches terminées,
-  * Avoir une aide dans l'interface console **afin de** connaître toutes les commandes disponible et ce qu'elles font,
+  * Avoir une aide dans l'interface console **afin de** connaître toutes les commandes disponibles et ce qu'elles font,
   * Disposer d'une interface graphique simple et intuitive.
 
 _Quelques idées d'implémentations futures / pistes d'amélioration intéressantes :_
 
 * En tant qu'utilisateur, je veux... :
-  * Eventuellement enregistrer une date butoir pour ma tâche **afin de** mieux gérer les priorités,
+  * Éventuellement, enregistrer une date butoir pour ma tâche **afin de** mieux gérer les priorités,
   * Voir toutes les tâches triées en fonction de la date butoir (celles sans date seraient en tête de liste).
 
 ### Contraintes
@@ -47,7 +47,7 @@ L'application Java doit répondre à certaines exigences générales :
 * Comporte au moins un héritage utilisé à bon escient,
 * Comporte au moins une interface utilisée à bon escient.
 
-De plus, il devra répondre à quelques exigences propre au projet :
+De plus, il devra répondre à quelques exigences propres au projet :
 
 * Le stockage des tâches est nécessaire pour permettre à l'utilisateur de retrouver ces tâches après avoir quitté l'application,
 * Un système d'ID doit être implémenté afin de faciliter la suppression d'une tâche.
@@ -56,8 +56,41 @@ De plus, il devra répondre à quelques exigences propre au projet :
 
 ## Concepts Orienté-Objets
 
+Java est un langage de programmation orienté objet.
+En d'autres termes, il s'articule autour d'objets et de données plutôt que d'actions et de logique, ce qui signifie que les objets à manipuler sont plus importants que la logique à utiliser pour effectuer les manipulations.
+
+Dans ce projet, une interface principale [Command.java](https://github.com/melvinmajor/TaskList/blob/cli/src/commands/Command.java) est présente.
+Elle propose une structure pour toutes les commandes inclus dans ce même package [commands](https://github.com/melvinmajor/TaskList/tree/master/src/commands) proposant ainsi une description, ce qu'il exécute et une explication sur son usage.
+
 ## Architecture MVC
 
+> La structure du pattern MVC (Model-View-Controller) est faite de la manière suivante :
+>
+> * Un modèle (Model) contient les données à afficher.
+> * Une vue (View) contient la présentation de l'interface graphique.
+> * Un contrôleur (Controller) contient la logique concernant les actions effectuées par l'utilisateur.
+
+Dans ce projet, nous assimilons :
+
+* Le modèle comme étant le fichier contenant la liste de tâches, fichier étant généré par [Memory.java](https://github.com/melvinmajor/TaskList/blob/master/src/storage/Memory.java) présent dans le package [storage](https://github.com/melvinmajor/TaskList/tree/master/src/storage).
+Les éléments des tâches sont récupérés via [Task.java](https://github.com/melvinmajor/TaskList/blob/master/src/task/Task.java).
+* Concernant les vues :
+  * L'interface console _(= CLI)_, présent dans le package [task](https://github.com/melvinmajor/TaskList/tree/master/src/task), directement dans [Main.java](https://github.com/melvinmajor/TaskList/blob/master/src/task/Main.java),
+  * L'interface graphique _(= GUI)_, présent dans le package [gui](https://github.com/melvinmajor/TaskList/tree/gui/src/gui), directement dans [Screen.java](https://github.com/melvinmajor/TaskList/blob/gui/src/gui/Screen.java).
+* Le contrôleur étant représenté par les commandes dans le package [commands](https://github.com/melvinmajor/TaskList/tree/master/src/commands) qui est muni d'une interface et des différentes commandes que l'utilisateur peut utiliser.
+
 ## Collection
+
+Une Map est utilisée pour lister les différentes commandes disponibles pour l'utilisateur.
+Cette Map, nommée **commands**, permet de comparer la commande entrée par l'utilisateur et si elle correspond à une commande disponible, le contrôleur correspondant est alors appelé.
+
+De plus, une List est utilisée pour faciliter l'affichage et la gestion des tâches présents dans le fichier généré par [Memory.java](https://github.com/melvinmajor/TaskList/blob/master/src/storage/Memory.java)
+
+```java
+private static Map<String, Command> commands = new HashMap<>();
+public static List<Task> tasks = new ArrayList<>();
+```
+
+[Code snippet - Main.java](https://github.com/melvinmajor/TaskList/blob/8325f856b0b8e1dfeb18ff6f5fa4844d045ee1d0/src/task/Main.java#L20-L21)
 
 ## Interface graphique
