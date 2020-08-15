@@ -7,12 +7,12 @@ Certains attributs sont public, d'autres privé avec présence de getters/setter
 
 La gestion d'exceptions est présente :
 
-* [getCommand](https://github.com/melvinmajor/TaskList/blob/8325f856b0b8e1dfeb18ff6f5fa4844d045ee1d0/src/task/Main.java#L72-L74) est utilisé afin de parcourir la Map commands.
+* [getCommand](https://github.com/melvinmajor/TaskList/blob/master/src/task/Main.java#L71-L73) est utilisé afin de parcourir la Map commands.
   Les Map ayant une gestion d'exception coïncidant avec celle nécessaire ici, aucune particularité de gestion d'exception n'a été ajoutée.
-* La gestion d'exception liée à la méthode `equals(Object obj)` est présente dans [Task.java](https://github.com/melvinmajor/TaskList/blob/8325f856b0b8e1dfeb18ff6f5fa4844d045ee1d0/src/task/Task.java#L45-L61).
-* La gestion d'exception liée à l'utilisation de la commande [exit](https://github.com/melvinmajor/TaskList/blob/8325f856b0b8e1dfeb18ff6f5fa4844d045ee1d0/src/task/Main.java#L41-L60) est présente.
+* La gestion d'exception liée à la méthode `equals(Object obj)` est présente dans [Task.java](https://github.com/melvinmajor/TaskList/blob/master/src/task/Task.java#L45-L61).
+* La gestion d'exception liée à l'utilisation de la commande [exit](https://github.com/melvinmajor/TaskList/blob/master/src/task/Main.java#L40-L59) est présente.
   Ici, nous voyons que tant que l'utilisateur n'écrit pas la valeur `exit`, le programme analyse la commande inscrite, fait appel à `getCommand` et appelle la méthode `execute()` si elle existe, renvoie un message si elle n'existe pas.
-* Les commandes présentes dans le package [commands](https://github.com/melvinmajor/TaskList/tree/cli/src/commands) ont une gestion d'exception en fonction des besoins :
+* Les commandes présentes dans le package [commands](https://github.com/melvinmajor/TaskList/tree/master/src/commands) ont une gestion d'exception en fonction des besoins :
   * `AddCommand` dispose d'une gestion d'exception au cas où la description entrée par l'utilisateur est vide,
   * `DeleteCommand` dispose d'une gestion d'exception au cas où l'ID entré par l'utilisateur n'est pas attribué, le programme attend l'appel d'une nouvelle commande en lieu et place d'un ID pour supprimer une tâche.
     Dans le cas où l'utilisateur n'entre aucun ID et appuie sur <kbd>Enter</kbd>, le programme attendra qu'il entre un ID.

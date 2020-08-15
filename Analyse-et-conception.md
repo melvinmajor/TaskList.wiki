@@ -59,7 +59,7 @@ De plus, il devra répondre à quelques exigences propres au projet :
 Java est un langage de programmation orienté objet.
 En d'autres termes, il s'articule autour d'objets et de données plutôt que d'actions et de logique, ce qui signifie que les objets à manipuler sont plus importants que la logique à utiliser pour effectuer les manipulations.
 
-Dans ce projet, une interface principale [Command.java](https://github.com/melvinmajor/TaskList/blob/cli/src/commands/Command.java) est présente.
+Dans ce projet, une interface principale [Command.java](https://github.com/melvinmajor/TaskList/blob/master/src/commands/Command.java) est présente.
 Elle propose une structure pour toutes les commandes inclus dans ce même package [commands](https://github.com/melvinmajor/TaskList/tree/master/src/commands) proposant ainsi une description, ce qu'il exécute et une explication sur son usage.
 
 ## Architecture MVC
@@ -76,7 +76,7 @@ Dans ce projet, nous assimilons :
 Les éléments des tâches sont récupérés via [Task.java](https://github.com/melvinmajor/TaskList/blob/master/src/task/Task.java).
 * Concernant les vues :
   * L'interface console _(= CLI)_, présent dans le package [task](https://github.com/melvinmajor/TaskList/tree/master/src/task), directement dans [Main.java](https://github.com/melvinmajor/TaskList/blob/master/src/task/Main.java),
-  * L'interface graphique _(= GUI)_, présent dans le package [gui](https://github.com/melvinmajor/TaskList/tree/gui/src/gui), directement dans [Screen.java](https://github.com/melvinmajor/TaskList/blob/gui/src/gui/Screen.java).
+  * L'interface graphique _(= GUI)_, présent dans le package [gui](https://github.com/melvinmajor/TaskList/tree/master/src/gui), directement dans [Screen.java](https://github.com/melvinmajor/TaskList/blob/master/src/gui/Screen.java).
 * Le contrôleur étant représenté par les commandes dans le package [commands](https://github.com/melvinmajor/TaskList/tree/master/src/commands) qui est muni d'une interface et des différentes commandes que l'utilisateur peut utiliser.
 
 ## Collection
@@ -91,6 +91,6 @@ private static Map<String, Command> commands = new HashMap<>();
 public static List<Task> tasks = new ArrayList<>();
 ```
 
-[Code snippet - Main.java](https://github.com/melvinmajor/TaskList/blob/8325f856b0b8e1dfeb18ff6f5fa4844d045ee1d0/src/task/Main.java#L20-L21)
+[Code snippet - Main.java](https://github.com/melvinmajor/TaskList/blob/master/src/task/Main.java#L20-L22)
 
 ## Interface graphique
