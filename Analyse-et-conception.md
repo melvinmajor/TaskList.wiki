@@ -54,6 +54,8 @@ De plus, il devra répondre à quelques exigences propres au projet :
 
 ## Diagramme de classe UML
 
+![Diagramme de classe UML du projet TaskList](https://github.com/melvinmajor/TaskList/raw/master/src/UML.png)
+
 ## Concepts Orienté-Objets
 
 Java est un langage de programmation orienté objet.
