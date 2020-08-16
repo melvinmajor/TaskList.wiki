@@ -56,6 +56,15 @@ De plus, il devra répondre à quelques exigences propres au projet :
 
 ![Diagramme de classe UML du projet TaskList](https://github.com/melvinmajor/TaskList/raw/master/src/UML.png)
 
+Le programme est structuré en différents packages :
+
+* [commands](https://github.com/melvinmajor/TaskList/tree/master/src/commands) : dispose d'une interface principale auquel toutes les classes en dépendent. C'est ici qu'on retrouve toutes les commandes dont l'utilisateur à accès (hormis `exit` étant un appel système),
+* [storage](https://github.com/melvinmajor/TaskList/tree/master/src/storage) : toute la gestion d'enregistrement des tâches s'y retrouve. Ainsi, malgré la fermeture de l'application en vue console ou graphique, au prochain démarrage, les données utilisateurs ne sont pas perdues puisque stocké physiquement et localement,
+* [task](https://github.com/melvinmajor/TaskList/tree/master/src/task) : l'interface console (fichier [Main.java](https://github.com/melvinmajor/TaskList/blob/master/src/task/Main.java)) ainsi que la structure d'une tâche et la façon dont elle s'affiche y sont présent,
+* [gui](https://github.com/melvinmajor/TaskList/tree/master/src/gui) : un package spécifiquement dédié à l'interface graphique. Cette interface tient en une seule classe mais elle pourrait être scindée afin de gagner un peu au niveau clarté. Par soucis d'efficacité au niveau du temps de développement, ce découpage en plusieurs petits fichiers n'a pas été réalisé.
+
+L'explication par rapport à l'architecture MVC est expliqué plus bas.
+
 ## Concepts Orienté-Objets
 
 Java est un langage de programmation orienté objet.
@@ -81,6 +90,9 @@ Les éléments des tâches sont récupérés via [Task.java](https://github.com/
   * L'interface graphique _(= GUI)_, présent dans le package [gui](https://github.com/melvinmajor/TaskList/tree/master/src/gui), directement dans [Screen.java](https://github.com/melvinmajor/TaskList/blob/master/src/gui/Screen.java).
 * Le contrôleur étant représenté par les commandes dans le package [commands](https://github.com/melvinmajor/TaskList/tree/master/src/commands) qui est muni d'une interface et des différentes commandes que l'utilisateur peut utiliser.
 
+Des héritages sont présent concernant [AddCommandGui](https://github.com/melvinmajor/TaskList/blob/master/src/commands/AddCommandGui.java) dépendant de [AddCommand](https://github.com/melvinmajor/TaskList/blob/master/src/commands/AddCommand.java), de même pour [DeleteCommandGui](https://github.com/melvinmajor/TaskList/blob/master/src/commands/DeleteCommandGui.java) dépendant de [DeleteCommand](https://github.com/melvinmajor/TaskList/blob/master/src/commands/DeleteCommand.java).
+Les versions `Gui` de ces derniers disposent d'une méthode `execute()` modifiée étant donné qu'il est attendu d'avoir l'affichage de messages graphique plutôt que console.
+
 ## Collection
 
 Une Map est utilisée pour lister les différentes commandes disponibles pour l'utilisateur.
@@ -96,6 +108,8 @@ public static List<Task> tasks = new ArrayList<>();
 [Code snippet - Main.java](https://github.com/melvinmajor/TaskList/blob/master/src/task/Main.java#L20-L22)
 
 ## Interface graphique
+
+> Si besoin, les images sont disponible dans le dossier [doc](https://github.com/melvinmajor/TaskList/tree/master/doc) du repository.
 
 | Vue principale | Ajout d'une tâche | Ajout d'une tâche vide affichant un message | Suppression d'une tâche |
 |----------------|-------------------|---------------------------------------------|-------------------------|

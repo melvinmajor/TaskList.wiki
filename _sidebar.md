@@ -8,6 +8,7 @@
   * [A.5 Architecture MVC](https://github.com/melvinmajor/TaskList/wiki/Analyse-et-conception#architecture-mvc)
   * [A.6 Collection](https://github.com/melvinmajor/TaskList/wiki/Analyse-et-conception#collection)
   * [A.7 Interface graphique](https://github.com/melvinmajor/TaskList/wiki/Analyse-et-conception#interface-graphique)
+  * [A.8 Interface console](https://github.com/melvinmajor/TaskList/wiki/Analyse-et-conception#interface-console)
 * [B. Implémentation et robustesse](https://github.com/melvinmajor/TaskList/wiki/Impl%C3%A9mentation-et-robustesse)
   * [B.1 Gestion des erreurs](https://github.com/melvinmajor/TaskList/wiki/Impl%C3%A9mentation-et-robustesse#gestion-des-erreurs)
   * [B.2 Tests unitaires](https://github.com/melvinmajor/TaskList/wiki/Impl%C3%A9mentation-et-robustesse#tests-unitaires)

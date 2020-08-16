@@ -29,7 +29,7 @@ Ce problème a été rencontré sur les différents ordinateurs munis de _Eclips
 
 ## Git
 
-L'utilisation de GitHub s'est faite via le client Bash et l'utilisation des commandes correspondantes.
+L'utilisation de GitHub s'est faite exclusivement via le client Git Bash et l'utilisation des commandes correspondantes.
 Ayant été par moment non présent chez moi et souhaitant avancer sur le projet, Git a été utilisé entre deux appareils différents.
 
 L'utilisation de différentes branches afin de gagner en clarté et en structure a été suivie.

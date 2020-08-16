@@ -46,5 +46,11 @@ _**Au niveau de l'interface graphique :**_
 
 ## Bonus
 
+* Utilisation de Threads pour les deux interfaces,
+* Développement réalisé sur base d'une réflexion typée à la méthodologie Scrum :
+  * Début du développement le 20 juillet,
+  * Interface console opérationnelle depuis le 26 juillet,
+  * Interface graphique en mock-up depuis le 6 aout,
+  * Interface graphique opérationnelle depuis le 15 aout.
 * Présence d'une gestion avec message d'erreur lorsqu'on ajoute une tâche, mais qu'aucune valeur n'est entrée tant au niveau interface console que graphique,
 * Interface console : en utilisant la commande delete, l'interface attend une valeur. Si aucune valeur n'est entrée et qu'on appuie sur <kbd>Enter</kbd>, l'interface ne réagit pas et attend un ID. Si une autre valeur est entrée qu'un chiffre, le programme comprendra qu'il faut quitter la commande.
