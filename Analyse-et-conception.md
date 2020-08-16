@@ -96,3 +96,14 @@ public static List<Task> tasks = new ArrayList<>();
 [Code snippet - Main.java](https://github.com/melvinmajor/TaskList/blob/master/src/task/Main.java#L20-L22)
 
 ## Interface graphique
+
+| Vue principale | Ajout d'une tâche | Ajout d'une tâche vide affichant un message | Suppression d'une tâche |
+|----------------|-------------------|---------------------------------------------|-------------------------|
+| ![TaskList GUI v1.0 on Windows - Main](https://github.com/melvinmajor/TaskList/raw/master/doc/GUI-v1.0win-Main.png) | ![TaskList GUI v1.0 on Windows - Add a task](https://github.com/melvinmajor/TaskList/raw/master/doc/GUI-v1.0win-Add.png) | ![TaskList GUI v1.0 on Windows - Error message when the new task has an empty string](https://github.com/melvinmajor/TaskList/raw/master/doc/GUI-v1.0win-AddError.png) | ![TaskList GUI v1.0 on Windows - Delete](https://github.com/melvinmajor/TaskList/raw/master/doc/GUI-v1.0win-Delete.png) |
+| ![TaskList GUI v1.0 on macOS - Main](https://github.com/melvinmajor/TaskList/raw/master/doc/GUI-v1.0macOS-Main.png) | ![TaskList GUI v1.0 on macOS - Add a task](https://github.com/melvinmajor/TaskList/raw/master/doc/GUI-v1.0macOS-Add.png) | ![TaskList GUI v1.0 on macOS - Error message when the new task has an empty string](https://github.com/melvinmajor/TaskList/raw/master/doc/GUI-v1.0macOS-AddError.png) | ![TaskList GUI v1.0 on macOS - Delete](https://github.com/melvinmajor/TaskList/raw/master/doc/GUI-v1.0macOS-Delete.png) |
+
+![TaskList CLI + GUI v1.0 - Same data on both views](https://github.com/melvinmajor/TaskList/raw/master/doc/CLI%2BGUI-v1.0.png)
+
+## Interface console
+
+![TaskList CLI v1.0 - Complete test on CLI](https://github.com/melvinmajor/TaskList/raw/master/doc/CLI-v1.0.png)

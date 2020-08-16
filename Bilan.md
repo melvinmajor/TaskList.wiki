@@ -5,6 +5,8 @@
 Étant arrivé à une interface console et une interface graphique arrivant à fonctionner avec une base de code commune, respectant l'architecture MVC et accédant au même fichier centralisant les tâches enregistrées par l'utilisateur, on peut considérer le projet comme fonctionnel.
 
 Malheureusement, il reste encore une zone d'ombre à corriger : le rafraichissement automatisé de l'interface graphique afin d'afficher les modifications apportées aux tâches (nouvelle tâche, suppression d'une tâche existante).
+Ce problème n'est rencontré que sur Windows.
+En effet, sur macOS et Linux, le rafraîchissement se fait bel et bien correctement.
 
 De plus, avec un peu plus de temps, il aurait été possible d'ajouter des fonctionnalités complémentaires.
 
@@ -38,7 +40,7 @@ _**Au niveau de l'interface console :**_
 
 _**Au niveau de l'interface graphique :**_
 
-* Rafraichissement automatisé de l'affichage des tâches,
+* Rafraichissement automatisé de l'affichage des tâches sur Windows **(problème non rencontré sur macOS et Linux)**,
 * Possibilité de choisir une tâche en cliquant dessus et en appuyant sur le bouton Delete, cela supprime la tâche directement,
 * Amélioration de l'interface dans son ensemble afin de la rendre plus attrayante.
 
